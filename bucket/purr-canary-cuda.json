@@ -1,6 +1,6 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "0.1.0-canary.370",
+    "version": "0.1.0-canary.371",
     "description": "Transcribe audio files and URLs on this computer (command-line tool, canary build)",
     "homepage": "https://github.com/gaetschwartz/purr",
     "license": "MIT",
@@ -8,12 +8,12 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/gaetschwartz/purr/releases/download/canary-0.1.0-canary.370/purr-cli-windows-x64-cuda-vulkan.zip",
-                "https://github.com/gaetschwartz/purr/releases/download/canary-0.1.0-canary.370/purr-runtime-cuda-windows-x64.zip"
+                "https://github.com/gaetschwartz/purr/releases/download/canary-0.1.0-canary.371/purr-cli-windows-x64-cuda-vulkan.zip",
+                "https://github.com/gaetschwartz/purr/releases/download/canary-0.1.0-canary.371/purr-runtime-cuda-windows-x64.zip"
             ],
             "hash": [
-                "b2efcdf79ce0cc324ca42d07a954c4a510cf50227e7b45e565d682f3fbbdccd4",
-                "ef7e41906d5d0dbffeb10fcb48ae941effdd4f11b3749dce9c708946bae150ba"
+                "40c58c725319591a76fccaf202328b952aedf10118280d2699aa1ef07397be37",
+                "a4a2ed06f2259a33aba636bb82fcbe07ad58de74b65b0010725ed88f96112b1a"
             ]
         }
     },
